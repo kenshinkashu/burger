@@ -1,0 +1,82 @@
+<!-- order.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Order Form</title>
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+
+  <div class="order-container">
+
+    <a href="index.html" class="back-btn">
+        Back
+    </a>
+
+    <h1>Place Your Order</h1>
+
+    <form>
+
+      <div class="input-box">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+      </div>
+
+      <div class="input-box">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter phone number" required>
+      </div>
+
+      <div class="input-box">
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter email">
+      </div>
+
+      <div class="input-box">
+        <label>Delivery Address</label>
+        <textarea placeholder="Enter full address" required></textarea>
+      </div>
+
+      <div class="input-box">
+        <label>Select Food Item</label>
+        <select required>
+          <option value="">Choose Item</option>
+          <option>Patty Burger</option>
+          <option>Burger Combo</option>
+          <option>Special Cheese Burger</option>
+          <option>Three Burger Combo</option>
+          <option>Saucy Burger</option>
+          <option>Extra vegetable Burger</option>
+        </select>
+      </div>
+
+      <div class="input-box">
+        <label>Quantity</label>
+        <input type="number" min="1" value="1">
+      </div>
+
+      <div class="input-box">
+        <label>Payment Method</label>
+
+        <div class="payment-method">
+          <label><input type="radio" name="payment"> Cash on Delivery</label>
+
+          <label><input type="radio" name="payment"> UPI</label>
+
+          <label><input type="radio" name="payment"> Card</label>
+        </div>
+      </div>
+
+      <button type="submit" class="order-btn">
+        Confirm Order
+      </button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
